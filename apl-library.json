@@ -1,0 +1,20 @@
+{
+  "name": "codebangla",
+  "package": "codebangla",
+  "version": "1.0.0",
+  "title": "مكتبة codebangla — مكتبة codebangla للغة APL للغة APL",
+  "description": "مكتبة codebangla للغة APL. كلمات عربية للغة APL تلف حزمة codebangla.",
+  "entry": "codebangla_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "codebangla"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "codebangla"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-codebangla"
+}
