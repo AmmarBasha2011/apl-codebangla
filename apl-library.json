@@ -3,7 +3,7 @@
  "package": "codebangla",
  "version": "1.0.0",
  "title": "مكتبة codebangla للغة APL",
- "description": "مكتبة codebangla للغة APL. كلمات عربية للغة APL تلف حزمة codebangla.",
+ "description": "كتابة بايثون بكلمات بنغالية بأسماء عربية: تحويل الكود إلى بايثون القياسي.",
  "entry": "codebangla_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
